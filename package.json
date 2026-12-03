@@ -1,0 +1,19 @@
+{
+  "name": "spark-eda",
+  "productName": "星火EDA",
+  "version": "1.0.0",
+  "description": "星火EDA · 一体化电子设计工作台（原理图 / 电路仿真 / FPGA / PCB / 3D 建模 / 嘉立创商城）",
+  "main": "launcher.js",
+  "author": "SparkEDA",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "devDependencies": {
+    "electron": "^45.6.0"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  }
+}
