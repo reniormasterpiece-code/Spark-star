@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spark-star EDA Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; background: #070c16; color: #dfe8f7; font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif; }
+    main { max-width: 820px; margin: 0 auto; padding: 48px 22px 72px; }
+    h1 { font-size: 30px; line-height: 1.25; margin: 0 0 8px; color: #fff; }
+    h2 { font-size: 20px; margin: 34px 0 10px; color: #22d3ee; }
+    h3 { font-size: 16px; margin: 22px 0 6px; color: #a5f3fc; }
+    p, li { color: #c8d4e8; }
+    .meta { color: #8ea3c2; font-size: 14px; margin-bottom: 28px; }
+    a { color: #67e8f9; }
+    .box { border: 1px solid #1e3a52; border-radius: 10px; padding: 16px 18px; background: #0a1524; }
+    .lang { margin-top: 52px; border-top: 1px solid #1e3a52; padding-top: 30px; }
+    code { color: #bae6fd; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Spark-star EDA Privacy Policy</h1>
+  <p class="meta">Last updated: December 16, 2026</p>
+
+  <div class="box">
+    <strong>Summary:</strong> Spark-star EDA runs locally. We do not collect telemetry, create user accounts, show advertisements, or upload your project files.
+  </div>
+
+  <h2>1. What the application stores locally</h2>
+  <ul>
+    <li><strong>Project files:</strong> portable builds store projects in the application's <code>projects/</code> folder; installed builds store them in <code>Documents\星火EDA\projects\</code>.</li>
+    <li><strong>Preferences:</strong> themes, window state, and tool paths are stored in the Electron user-data folder (<code>%APPDATA%\星火EDA</code> for installed builds, or the application's <code>.userdata</code> folder for portable builds).</li>
+    <li><strong>Simulation files:</strong> generated netlists, logs, and waveforms are written to the project's local <code>.runs/</code> folder.</li>
+    <li><strong>Diagnostic log:</strong> a local <code>electron.log</code> may be written for troubleshooting. It is not transmitted.</li>
+  </ul>
+
+  <h2>2. Network access</h2>
+  <p>Spark-star EDA does not upload project data. The only application-initiated network access is the embedded LCSC component mall, which loads the official LCSC website. Login, cart, and ordering are handled by LCSC under its own privacy policy. The application does not store LCSC account credentials.</p>
+  <p>External links opened by the user are sent to the system browser. Circuit-simulation and electronic-design tools such as LTspice, ngspice, GNU Octave, Qucs-S, and KiCad are optional external applications installed by the user; they are not bundled with Spark-star EDA, and their own privacy practices apply.</p>
+
+  <h2>3. Telemetry, advertising, and analytics</h2>
+  <p>Spark-star EDA contains no telemetry, analytics, crash-reporting upload, advertising SDK, or user-account system.</p>
+
+  <h2>4. Data deletion</h2>
+  <ul>
+    <li>Delete projects from the application or remove the project folder.</li>
+    <li>Uninstalling an installed build keeps <code>Documents\星火EDA</code> by default; select the delete-data option in the uninstaller or delete the folder manually.</li>
+    <li>Delete <code>%APPDATA%\星火EDA</code> (installed) or <code>.userdata</code> (portable) to remove preferences.</li>
+  </ul>
+
+  <h2>5. Children</h2>
+  <p>Spark-star EDA is a general-purpose electronic-design tool and is not directed at children. We do not knowingly collect personal information from children.</p>
+
+  <h2>6. Changes and contact</h2>
+  <p>If this policy changes, the updated version will be posted on this page with a new date. Questions can be sent through the project's public issue tracker:</p>
+  <p><a href="https://github.com/RenoirMasterpiece-Code/Spark-star/issues">https://github.com/RenoirMasterpiece-Code/Spark-star/issues</a></p>
+
+  <section class="lang" lang="zh-CN">
+    <h1>星火EDA 隐私政策</h1>
+    <p class="meta">最后更新：2026 年 12 月 16 日</p>
+
+    <div class="box">
+      <strong>摘要：</strong>星火EDA 在本机运行。我们不收集遥测、不创建用户账号、不展示广告、不上传项目文件。
+    </div>
+
+    <h2>一、本机保存的数据</h2>
+    <ul>
+      <li><strong>项目文件：</strong>便携版保存在软件目录的 <code>projects/</code>；安装版保存在 <code>文档\星火EDA\projects\</code>。</li>
+      <li><strong>偏好设置：</strong>主题、窗口状态和工具路径保存在 Electron 用户数据目录（安装版为 <code>%APPDATA%\星火EDA</code>，便携版为软件目录的 <code>.userdata</code>）。</li>
+      <li><strong>仿真文件：</strong>网表、日志和波形保存在项目本地的 <code>.runs/</code> 目录。</li>
+      <li><strong>诊断日志：</strong>本地可能生成 <code>electron.log</code>，仅用于排查问题，不会上传。</li>
+    </ul>
+
+    <h2>二、网络访问</h2>
+    <p>星火EDA 不会上传项目数据。应用内主动联网的场景只有内嵌的嘉立创元件商城，它会加载嘉立创官方网站；登录、购物车和下单由嘉立创按其隐私政策处理，本软件不保存商城账号密码。用户点击的外部链接交给系统浏览器打开。LTspice、ngspice、GNU Octave、Qucs-S、KiCad 等工具是用户自行安装的可选外部软件，不包含在星火EDA 安装包中，它们各自适用其隐私政策。</p>
+
+    <h2>三、遥测、广告和分析</h2>
+    <p>星火EDA 不包含遥测、分析、崩溃数据上传、广告 SDK 或用户账号系统。</p>
+
+    <h2>四、删除数据</h2>
+    <ul>
+      <li>在应用内删除项目，或手动删除项目目录。</li>
+      <li>安装版卸载默认保留 <code>文档\星火EDA</code>；可在卸载器中勾选删除，或手动删除。</li>
+      <li>删除 <code>%APPDATA%\星火EDA</code>（安装版）或 <code>.userdata</code>（便携版）可清除偏好设置。</li>
+    </ul>
+
+    <h2>五、儿童</h2>
+    <p>星火EDA 是通用电子设计工具，不面向儿童。我们不会主动收集儿童个人信息。</p>
+
+    <h2>六、变更与联系</h2>
+    <p>政策更新后会在本页面发布并修改日期。如有疑问，可通过仓库 Issue 联系：</p>
+    <p><a href="https://github.com/RenoirMasterpiece-Code/Spark-star/issues">https://github.com/RenoirMasterpiece-Code/Spark-star/issues</a></p>
+  </section>
+</main>
+</body>
+</html>
